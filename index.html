@@ -1,1 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emerging Resource | Residential Recovery Campus</title>
+<meta name="description" content="A 25-acre residential rehabilitation and mental wellness campus with medical care, therapy and five-star hospitality.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6efe2;--card:#fffaf0;--ink:#2f241b;--deep:#4a3526;--on:#fbf3e4;--leaf:#56672f;--sun:#d9973b;--line:#ddcdb0}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1d1610;--card:#2a2018;--ink:#efe5d3;--deep:#33241a;--on:#fbf3e4;--leaf:#b4c67f;--line:#4a3a2a}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font:17px/1.65 Mulish,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3{font-family:'Marcellus',Georgia,serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(2.2rem,6vw,4.2rem);max-width:18ch}
+h2{font-size:clamp(1.6rem,3.5vw,2.4rem);margin-bottom:12px}
+h3{font-size:1.15rem;margin-bottom:6px;color:var(--leaf)}
+a{color:inherit}
+nav{background:var(--deep);color:var(--on);display:flex;flex-wrap:wrap;gap:8px 24px;padding:calc(14px + env(safe-area-inset-top,0px)) 6vw 14px;position:sticky;top:0;z-index:5}
+nav b{font-family:'Marcellus',serif;margin-right:auto}
+nav a{text-decoration:none}
+header{background:var(--deep);color:var(--on);padding:9vh 6vw 10vh}
+header p{max-width:56ch;margin:20px 0 28px;font-size:1.15rem}
+.btn{display:inline-block;background:var(--sun);color:#1b1503;padding:13px 24px;border-radius:40px;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
+section{padding:64px 6vw;max-width:1200px;margin:auto;scroll-margin-top:60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:24px}
+.grid>div{background:var(--card);border-top:4px solid var(--leaf);padding:20px;border-radius:4px}
+ul{padding-left:18px}
+.map{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-rows:minmax(72px,11vw);gap:4px;margin:24px 0 14px;grid-template-areas:"n n r r r" "n n r r r" "o o t t v" "o o w s s" "a a w s s"}
+@media (min-width:900px){.map{grid-auto-rows:105px}}
+.map button{border:0;cursor:pointer;font:600 clamp(.7rem,2vw,1rem)/1.3 Mulish,sans-serif;color:#fff;padding:6px;border-radius:6px;overflow-wrap:anywhere}
+.map button[aria-pressed=true]{outline:4px solid var(--sun);outline-offset:-4px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+#info{background:var(--card);padding:18px 20px;border-left:5px solid var(--sun);min-height:90px}
+ol{padding-left:22px}
+ol li{margin-bottom:10px}
+table{width:100%;border-collapse:collapse;margin-top:18px;background:var(--card)}
+td,th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+footer{background:var(--deep);color:var(--on);padding:48px 6vw calc(48px + env(safe-area-inset-bottom,0px))}
+footer p{margin-top:10px;max-width:75ch}
+header{padding-bottom:0}.grid>div{border-radius:18px 18px 4px 4px}
 
+/* Resort theme. To use a photo background, save it as resort.jpg beside this file. */
+:root{color-scheme:light;--bg:#e4f4ef;--card:rgba(255,255,255,.92);--ink:#0f2e33;--deep:#0b4f5c;--on:#f2fffb;--leaf:#17704a;--sun:#e8c46a;--line:#b9ddd2}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#06201f;--card:rgba(14,50,50,.92);--ink:#e2f5ee;--deep:#072f38;--on:#f2fffb;--leaf:#8fd9a8;--line:#1f4f4a}}
+body{background:var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 0 15%,rgba(36,140,80,.45),transparent 45%),radial-gradient(ellipse at 100% 45%,rgba(20,140,190,.4),transparent 50%),radial-gradient(ellipse at 15% 95%,rgba(60,160,70,.4),transparent 50%),var(--bg)}
+nav{background:var(--deep)}
+header{min-height:78vh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:9vh;background:linear-gradient(180deg,rgba(5,45,60,.35),rgba(4,50,35,.8)),url('resort.jpg') center/cover,linear-gradient(170deg,#0d5f86 0%,#14848c 40%,#1d7a4c 72%,#0c4a2c 100%)}
+header h1{text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.grid>div{border-radius:16px;box-shadow:0 10px 30px rgba(6,60,60,.14);border-top-color:#1b8a8f}
+footer{background:linear-gradient(135deg,#0b4f5c,#0c4a2c)}
+.page{scroll-margin-top:110px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:20px 6vw 32px}.pager a{font-weight:700}
+nav a[aria-current]{color:var(--sun)}
+@media print{nav,.pager a{display:none}}
+</style>
+</head>
+<body>
+<nav><b>Emerging Resource</b><a href="#home">Home</a><a href="#care">Treatment</a><a href="#life">Activities</a><a href="#campus">Campus</a><a href="#stay">Stay</a><a href="#cottages">Cottages</a><a href="#path">Programme</a><a href="#contact">Contact</a></nav>
+<div class="page" id="home">
+<header>
+<h1>Room to recover, across 25 open acres</h1>
+<p>Emerging Resource is a residential rehabilitation and mental wellness campus that brings psychiatric care, structured therapy and five-star hospitality together in natural surroundings.</p>
+<a class="btn" href="#contact">Talk to admissions</a><a class="btn" href="#campus">Explore the campus</a>
+</header>
+
+</div>
+<div class="page" id="care">
+<section>
+<h2>Treatment and clinical services</h2>
+<p>Each resident receives an assessment and a personal care plan, reviewed every week by the treating team.</p>
+<div class="grid">
+<div><h3>Detoxification</h3><ul><li>Medically supervised withdrawal management</li><li>Round-the-clock nursing and acute care</li><li>Doctor on call at all hours</li></ul></div>
+<div><h3>Addiction treatment</h3><ul><li>Alcohol dependence</li><li>Drug and substance use</li><li>12 Step programme and non-12-step options</li><li>Digital, gaming and gambling addiction</li></ul></div>
+<div><h3>Depression treatment</h3><ul><li>Psychiatric assessment and regular suicide-risk screening</li><li>Cognitive behavioural and interpersonal therapy</li><li>Medication where the psychiatrist advises it</li><li>Daily routine, activity and sleep support</li></ul></div>
+<div><h3>Rehabilitation</h3><ul><li>Residential and day-care programmes</li><li>Psychosocial and occupational rehabilitation</li><li>Life skills and vocational training</li><li>Supported return to family, study or work</li></ul></div>
+<div><h3>Mental health</h3><ul><li>Anxiety and stress</li><li>Care for co-occurring conditions</li><li>Psychiatric review and medication management</li></ul></div>
+<div><h3>Therapies</h3><ul><li>Individual and group counselling</li><li>Cognitive behavioural and dialectical behaviour therapy</li><li>Motivational enhancement</li><li>Trauma-informed care</li></ul></div>
+<div><h3>Family programme</h3><ul><li>Family counselling and education days</li><li>Communication and boundary workshops</li><li>Guest cottages for planned visits</li></ul></div>
+<div><h3>Relapse prevention and aftercare</h3><ul><li>Trigger and craving management plans</li><li>Online follow-up sessions</li><li>Alumni meetings and sponsor support</li></ul></div>
+</div>
+</section>
+
+</div>
+<div class="page" id="life">
+<section>
+<h2>Activities that support recovery</h2>
+<div class="grid">
+<div><h3>Body</h3><p>Yoga, fitness coaching, swimming, team games, nature walks and physiotherapy.</p></div>
+<div><h3>Mind</h3><p>Mindfulness, meditation, breathing practice, journaling and optional prayer or quiet time.</p></div>
+<div><h3>Creativity</h3><p>Art, music, dance movement, theatre, pottery and cooking classes.</p></div>
+<div><h3>Work and life skills</h3><p>Gardening, computer and language classes, financial planning, career guidance and resume support.</p></div>
+</div>
+</section>
+
+</div>
+<div class="page" id="campus">
+<section>
+<h2>The 25-acre campus plan</h2>
+<p>Each square of this plan is about one acre. Select an area to see what it holds.</p>
+<div class="map">
+<button style="grid-area:n;background:#14708a" data-d="A lake, shaded walking trails, meditation decks and a butterfly garden.">Lake and healing forest, 4 acres</button>
+<button style="grid-area:r;background:#0b5d4b" data-d="Private and twin mud cottages in separate clusters for men and women, with courtyards and a dining pavilion.">Mud cottages, 6 acres</button>
+<button style="grid-area:o;background:#2f7d32" data-d="Organic vegetable beds, orchard, nursery and a small animal care corner for horticulture and animal-assisted therapy.">Organic farm, 4 acres</button>
+<button style="grid-area:t;background:#1565a0" data-d="Counselling rooms, group halls, art and music studios, library and vocational training rooms.">Therapy centre, 2 acres</button>
+<button style="grid-area:v;background:#00796b" data-d="Guest cottages and a family counselling lounge.">Family village, 1 acre</button>
+<button style="grid-area:w;background:#00838f" data-d="Spa, steam, hydrotherapy pool, Ayurveda suites and a yoga shala.">Wellness and spa, 2 acres</button>
+<button style="grid-area:s;background:#2f6b41" data-d="Swimming pool, gym, badminton, tennis, box cricket, volleyball and a cycling track.">Sports grounds, 4 acres</button>
+<button style="grid-area:a;background:#1c4e6e" data-d="Reception, admissions, psychiatry clinic, detox unit, nursing station, pharmacy and ambulance bay near the gate.">Arrival and medical, 2 acres</button>
+</div>
+<p id="info" aria-live="polite">Select an area on the plan.</p>
+</section>
+
+</div>
+<div class="page" id="stay">
+<section>
+<h2>Five-star living</h2>
+<div class="grid">
+<div><h3>Your room</h3><p>Private or twin mud cottages with modern bathrooms, optional air-conditioning, daily housekeeping and laundry.</p></div>
+<div><h3>Dining</h3><p>Chef-prepared meals planned with a dietitian, with vegetarian, Jain and other diet options.</p></div>
+<div><h3>Concierge and safety</h3><p>Airport and station pick-up, 24-hour security, a discreet admission process and strict privacy of records.</p></div>
+</div>
+<div class="page" id="cottages">
+<section>
+<h2>Mud cottages</h2>
+<p>Earthen homes that stay naturally cool, set among trees.</p>
+<div class="grid"><div><h3>Private mud cottage</h3><p>Lime and mud walls, thatched roof, verandah seating and an attached modern bathroom.</p></div><div><h3>Cottage courtyard</h3><p>Small clusters around a shared courtyard for tea, conversation and evening circles.</p></div><div><h3>Yoga under the trees</h3><p>Morning yoga and meditation in the open air.</p></div></div>
+</section>
+
+</div>
+</section>
+
+</div>
+<div class="page" id="path">
+<section>
+<h2>Your path through the programme</h2>
+<ol>
+<li>Confidential enquiry and first assessment.</li>
+<li>Medical stabilisation and detox where needed.</li>
+<li>Residential therapy, commonly 30, 60 or 90 days according to clinical advice.</li>
+<li>Re-entry planning with your family.</li>
+<li>Aftercare and follow-up for at least a year.</li>
+</ol>
+</section>
+
+</div>
+<div class="page" id="contact">
+<footer>
+<h2>Talk to admissions</h2>
+<p>Phone: [your phone number]<br>Email: [your email address]<br>Address: [campus address]</p>
+<p>In an emergency call 112. For free mental health support in India, call Tele-MANAS on 14416.</p>
+<p>Recovery differs from person to person, and no outcome is guaranteed. © 2026 Emerging Resource.</p>
+</footer>
+
+</div>
+<script>
+var b=document.querySelectorAll('.map button'),i=document.getElementById('info');
+b.forEach(function(x){x.setAttribute('aria-pressed','false');x.onclick=function(){b.forEach(function(y){y.setAttribute('aria-pressed',y===x)});i.textContent=x.textContent+': '+x.dataset.d}});
+</script></body>
+</html>
